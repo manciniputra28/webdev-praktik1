@@ -1,14 +1,21 @@
-*.tar
-*.tar.*
-*.jar
-*.exe
-*.msi
-*.deb
-*.zip
-*.tgz
-*.log
-*.log.*
-*.sig
+# Dependencies
+node_modules/
 
-pkg/
-src/
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment variables (must NOT be committed)
+.env
+.env.*
+!.env.example
+
+# Logs & coverage
+*.log
+npm-debug.log*
+coverage/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
